@@ -1,0 +1,45 @@
+{
+  "target_name": "celecoxib",
+  "target_smiles": "Cc1ccc(-n2nc(C(F)(F)F)cc2-c2ccc(S(N)(=O)=O)cc2)cc1",
+  "population": 100,
+  "generations": 50,
+  "start_best_similarity": 0.1552,
+  "end_best_similarity": 0.4878,
+  "best_smiles": "Cc1ccc(-c2ccc(S(N)(=O)=O)cc2)cc1",
+  "best_qed": 0.8848,
+  "best_sa": 1.4777,
+  "best_novel_not_in_seed_set": true,
+  "best_equals_target": false,
+  "checkpoints": [
+    {
+      "generation": 0,
+      "smiles": "C=C(CNS(N)(=O)=O)c1ccccc1",
+      "similarity": 0.1552
+    },
+    {
+      "generation": 10,
+      "smiles": "Cc1ccc(C(=O)C(F)(F)c2cc(S(N)(=O)=O)ccc2C)c(C(C)(C)F)c1",
+      "similarity": 0.3226
+    },
+    {
+      "generation": 20,
+      "smiles": "Cc1ccc(S(N)(=O)=O)cc1C(F)(F)F",
+      "similarity": 0.3958
+    },
+    {
+      "generation": 30,
+      "smiles": "Cc1ccc(S(N)(=O)=O)cc1",
+      "similarity": 0.45
+    },
+    {
+      "generation": 40,
+      "smiles": "Cc1ccc(S(N)(=O)=O)cc1",
+      "similarity": 0.45
+    },
+    {
+      "generation": 50,
+      "smiles": "Cc1ccc(-c2ccc(S(N)(=O)=O)cc2)cc1",
+      "similarity": 0.4878
+    }
+  ]
+}
