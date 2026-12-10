@@ -1,0 +1,13 @@
+smiles,similarity,qed,sa,combined,origin
+Cc1ccc(-c2ccc(S(N)(=O)=O)cc2)cc1,0.4878,0.8848,1.4777,0.5736,novel
+Cc1ccc(-c2cc(S(N)(=O)=O)ccc2C(C)(F)F)cc1,0.451,0.9438,2.162,0.5389,novel
+Cc1ccc(-c2cc(S(N)(=O)=O)ccc2C(C)(C)F)cc1,0.451,0.9429,2.1869,0.5387,novel
+Cc1ccc(-c2cc(S(N)(=O)=O)ccc2C(N)(F)F)cc1,0.451,0.8528,2.3363,0.5288,novel
+Cc1ccc(S(N)(=O)=O)cc1,0.45,0.6737,1.437,0.5149,novel
+Cc1ccc(-c2cc(S(N)(=O)=O)ccc2C(C)(F)c2ccc(C)cc2)cc1,0.434,0.6999,2.7553,0.4942,novel
+Cc1ccc(-c2ccc(S(N)(=O)=O)cc2C(F)(F)F)c(F)c1,0.3889,0.8557,2.1337,0.4682,novel
+Cc1ccc(-c2cc(S(N)(=O)=O)ccc2-c2ccc(N)cc2)cc1,0.3922,0.716,1.8895,0.4588,novel
+Cc1ccc(-c2ccc(S(=O)(=O)c3ccc(S(N)(=O)=O)cc3-c3ccc(C)cc3)cc2)cc1,0.3846,0.4317,2.1059,0.4216,novel
+Cc1ccc(-c2ccc(C(C)(C)c3ccc(S(N)(=O)=O)cc3-c3ccc(C)cc3)cc2)cc1,0.3818,0.368,2.2244,0.4118,novel
+Cc1ccc(-c2cc(S(N)(=O)=O)ccc2C(N)(F)F)cc1O,0.3448,0.7494,2.5806,0.411,novel
+Cc1ccc(-c2cc(S(=O)(=O)c3ccc(C)cc3)ccc2C(C)(F)F)cc1,0.3519,0.5581,2.1655,0.4012,novel
