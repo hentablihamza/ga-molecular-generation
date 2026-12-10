@@ -1,0 +1,4 @@
+rdkit>=2023.9
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.7
